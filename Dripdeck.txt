@@ -1,0 +1,88 @@
+Project Name : DripDeck
+
+Developer charges : ₹8000
+Domain : 1 year hosting 
+Object Storage : Cloudflare R2 : ~$2-3 per month 
+
+Deployment : Render : $7/month for the Web Service (backend API) + ~$7-$10/month for the MongoDB = $14-$17/month
+
+Mail sender : 3000 emails free, then $1 per 1000 mails
+Payment Gateway : Razorpay : 2% of transaction amount
+
+Total Cost : ₹1500-₹1700 /month + 8000 Development Fees
+
+
+Deliverables : 
+- Fully functional e-commerce website 
+- Admin dashboard
+- One tap shipping and tracking using Shiprocket API
+- Source code with documentation
+- Deployment guide
+- User manual
+- API documentation
+- 1 month product support, QA testing & maintainance (afterwards 3000 per month)
+
+
+
+CUSTOMER FEATURES:
+------------------
+A. User Authentication & Profile Management
+- User registration with email verification
+- Secure login/logout functionality
+- Password reset and change options
+- Profile management (name, phone, addresses)
+- Order history and tracking
+B. Product Catalog & Search
+- Advanced search functionality
+- Multiple filter options (size, color, price, category)
+- Product sorting (price, popularity, newest)
+- Product detail pages with multiple images
+- Size charts and product specifications
+C. Shopping Cart & Wishlist
+- Add/remove items from cart
+- Quantity adjustment
+- Cart persistence across sessions
+- Wishlist functionality
+- Move items between cart and wishlist
+- Cart total calculation with taxes
+D. Checkout & Payment
+- Secure checkout process
+- Multiple payment options (credit/debit cards, digital wallets)
+- Address management for shipping
+- Order confirmation and email notifications
+- Invoice generation
+- Confirmation of order via Email
+E. Order Management
+- Order tracking with real-time status updates
+- Order history with detailed information
+- Reorder functionality
+- Order cancellation (within time limit)
+- Return and refund requests
+- Product reviews and ratings
+
+
+
+ADMIN FEATURES:
+---------------
+A. Dashboard & Analytics
+- Sales overview and revenue charts
+- Customer demographics
+- Inventory alerts and reports
+B. Product Management
+- Add new products with multiple images
+- Edit existing product information
+- Inventory management
+- Category and subcategory management
+- SEO optimization for products
+
+C. Order Management
+- View all orders with filtering options
+- Order status updates
+- Generate shipping labels
+- Handle returns and refunds
+- Customer communication tools
+- RTO (Return to Origin) management
+D. Customer Management
+- View customer profiles and order history
+- Customer support ticket system
+- Customer segmentation
